@@ -52,6 +52,8 @@ Commands run from the `Frontend` directory:
 - `npm run build:dev` — development build into `build/` with source maps.
 - `npm run build:prod` — production build into `build/`.
 - `npm run preview` — serves the production build locally.
+- `npm test` — runs unit tests (Vitest + Testing Library in jsdom).
+- `npm run test:watch` — runs unit tests in watch mode.
 - `npm run typecheck` — type-checks without emitting files.
 - `npm run typecheck:watch` — type-checks in watch mode.
 - `npm run analyze` — opens the bundle visualizer for the built project.
