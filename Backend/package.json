@@ -7,13 +7,15 @@
     "build": "tsc",
     "setup": "tsc && node dist/index.js",
     "start": "tsx watch src/index.ts",
-    "typecheck": "tsc --noEmit",
+    "test": "tsx --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json",
     "typecheck:watch": "tsc --noEmit --watch"
   },
   "keywords": [],
   "author": "Slurpeesh",
   "license": "ISC",
   "devDependencies": {
+    "socket.io-client": "^4.8.4",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2"
   },

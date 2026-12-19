@@ -38,7 +38,8 @@ Run commands from the `Backend` directory:
 - `npm run start` — starts the server on port `5122` in watch mode (`tsx watch src/index.ts`).
 - `npm run setup` — compiles TypeScript and starts the compiled server (`tsc && node dist/index.js`).
 - `npm run build` — transpiles TypeScript into `dist/` (`dist/index.js` and `dist/shared/*`).
-- `npm run typecheck` — type-checks without emitting files.
+- `npm test` — runs unit tests (Node test runner via `tsx`).
+- `npm run typecheck` — type-checks source and tests without emitting files.
 - `npm run typecheck:watch` — type-checks in watch mode.
 
 The HTTP server responds with `OK` on `GET /healthz` and `404` on all other routes. Socket.IO CORS is open (`origin: '*'`).
