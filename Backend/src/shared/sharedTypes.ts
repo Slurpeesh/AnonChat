@@ -1,7 +1,7 @@
-import { ReplySchema } from '@/schemas'
 import z from 'zod'
+import { ReplySchema } from './schemas'
 
-// synchronize with client types
+// Single source of truth for the Socket.IO protocol, shared by Backend and Frontend.
 
 export type IReply = z.infer<typeof ReplySchema>
 

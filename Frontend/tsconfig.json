@@ -16,7 +16,9 @@
     "isolatedModules": true,
     "paths": {
       "@/*": ["./src/*"],
-      "@public/*": ["./public/*"]
+      "@public/*": ["./public/*"],
+      "@shared/*": ["../Backend/src/shared/*"],
+      "zod": ["./node_modules/zod"]
     },
     "types": ["node"]
   },

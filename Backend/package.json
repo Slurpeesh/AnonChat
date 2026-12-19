@@ -14,12 +14,10 @@
   "author": "Slurpeesh",
   "license": "ISC",
   "devDependencies": {
-    "@types/express": "^5.0.6",
     "tsx": "^4.23.13",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "express": "^5.2.1",
     "socket.io": "^4.8.3",
     "zod": "^4.6.5"
   }

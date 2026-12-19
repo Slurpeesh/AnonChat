@@ -1,6 +1,13 @@
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
+
+const projectRoot = fileURLToPath(new URL('.', import.meta.url))
+const repoRoot = fileURLToPath(new URL('..', import.meta.url))
+const zodEntry = fileURLToPath(
+  new URL('./node_modules/zod/index.js', import.meta.url),
+)
 
 export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss()],
@@ -9,6 +16,9 @@ export default defineConfig(({ mode }) => ({
     port: 3000,
     strictPort: true,
     open: true,
+    fs: {
+      allow: [projectRoot, repoRoot],
+    },
   },
   build: {
     outDir: 'build',
@@ -16,6 +26,9 @@ export default defineConfig(({ mode }) => ({
   },
   resolve: {
     tsconfigPaths: true,
+    alias: {
+      zod: zodEntry,
+    },
   },
   css: {
     devSourcemap: mode === 'development',

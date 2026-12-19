@@ -1,4 +1,4 @@
-import { IReply } from '@/sharedTypes'
+import { IReply } from '@shared/sharedTypes'
 
 export interface IMessage {
   id: string

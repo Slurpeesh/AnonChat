@@ -1,4 +1,4 @@
-import { IReply } from '@/sharedTypes'
+import { IReply } from '@shared/sharedTypes'
 import { createSlice, PayloadAction } from '@reduxjs/toolkit'
 
 export interface IReplySlice {

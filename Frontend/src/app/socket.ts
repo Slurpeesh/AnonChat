@@ -1,4 +1,4 @@
-import { ClientToServerEvents, ServerToClientEvents } from '@/sharedTypes'
+import { ClientToServerEvents, ServerToClientEvents } from '@shared/sharedTypes'
 import { io, Socket } from 'socket.io-client'
 
 const URL = import.meta.env.PROD

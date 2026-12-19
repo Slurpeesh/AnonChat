@@ -1,13 +1,13 @@
-import {
+import type {
   ClientToServerEvents,
   InterServerEvents,
   ServerToClientEvents,
   SocketData,
-} from '@/sharedTypes'
+} from './shared/sharedTypes'
+import { ReplySchema } from './shared/schemas'
 import { randomUUID } from 'crypto'
 import { createServer } from 'http'
 import { Server, Socket } from 'socket.io'
-import { ReplySchema } from './schemas'
 
 const httpServer = createServer((req, res) => {
   if (req.url === '/healthz') {
